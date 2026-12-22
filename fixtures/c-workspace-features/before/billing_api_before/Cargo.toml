@@ -1,0 +1,7 @@
+[package]
+name = "billing_api_before"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+billing_core_before = { path = "../billing_core_before" }

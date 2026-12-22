@@ -1,0 +1,3 @@
+[workspace]
+members = ["billing_core_after", "billing_api_after"]
+resolver = "2"
