@@ -1,5 +1,7 @@
 # rust-codebase-architecture
 
+[![CI](https://github.com/Innerdialogue/rust-codebase-architecture/actions/workflows/ci.yml/badge.svg)](https://github.com/Innerdialogue/rust-codebase-architecture/actions/workflows/ci.yml)
+
 A portable AI agent skill (`SKILL.md`) for improving the architecture of an **existing** Rust crate or workspace. It audits modules and crate seams for shallow or leaky structure, presents deepening opportunities in a standalone HTML report with before/after diagrams, and refactors whichever candidate the user selects while preserving observable behaviour.
 
 ## When to use this skill
