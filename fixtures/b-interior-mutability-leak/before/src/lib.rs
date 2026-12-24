@@ -12,6 +12,7 @@ pub struct Entry {
 pub trait SessionBackend {
     fn put(&self, id: String, entry: Entry);
     fn len(&self) -> usize;
+    fn is_empty(&self) -> bool;
 }
 
 pub struct MemoryBackend {
@@ -42,6 +43,10 @@ impl SessionBackend for MemoryBackend {
 
     fn len(&self) -> usize {
         self.store.borrow().len()
+    }
+
+    fn is_empty(&self) -> bool {
+        self.len() == 0
     }
 }
 
